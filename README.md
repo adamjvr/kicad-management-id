@@ -66,7 +66,7 @@ Save the script `add_management_id.py` to your local machine.
 
 ## ▶️ Usage
 
-### Command
+### Example 1 – Process a library folder
 ```bash
 python add_management_id.py <folder_path>
 <folder_path>: Path to the folder containing your KiCad 6+ symbol library files.
@@ -81,10 +81,7 @@ Add/ensure unique Management_IDs.
 
 Write symbol_metadata.csv in the working directory.
 
-```bash
-python add_management_id.py ./My_KiCad_Library
-```
-### Example 1 – Process a single library folder
+### Example 2 – Process a single library folder
 
 ```bash
 python add_management_id.py ./My_KiCad_Library
